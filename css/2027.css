@@ -197,14 +197,12 @@
 .praise { width: var(--wrap); margin: 0 auto; }
 .praise .section__title { width: auto; }
 #work { scroll-margin-top: 40px; }
-.praise__lead { font-weight: 700; font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.3; letter-spacing: -0.01em; color: var(--gold-lite); text-wrap: balance; }
-.praise__by { display: flex; align-items: center; gap: 1rem; margin: 1.25rem 0 2.25rem; font-size: 1rem; line-height: 1.35; }
-.praise__by img { width: 64px; height: 64px; border-radius: 50%; border: 3px solid var(--gold); }
-.praise__by strong { display: block; font-weight: 700; }
-.praise__rest { display: grid; gap: 2rem; border-top: 3px solid var(--gold); padding-top: 2.25rem; }
-.praise__rest blockquote { font-size: 1rem; line-height: 1.55; }
-.praise__rest .praise__by { margin: 1.1rem 0 0; font-size: 0.875rem; }
-.praise__rest .praise__by img { width: 44px; height: 44px; border-width: 2px; }
+.praise__grid { display: grid; gap: 1.25rem; }
+.praise__card { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; padding: 1.5rem; border: 2px solid var(--gold); border-radius: 1.25rem; }
+.praise__card blockquote { margin: 0; font-size: 0.95rem; line-height: 1.6; }
+.praise__by { display: flex; align-items: center; gap: 0.875rem; font-size: 0.8rem; line-height: 1.4; color: var(--gold-lite); }
+.praise__by img { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--gold); }
+.praise__by strong { display: block; font-weight: 700; font-size: 0.9rem; color: var(--cream); }
 
 /* Sign-off */
 .signoff { text-align: center; padding: 5rem 1.25rem; }
@@ -226,7 +224,7 @@
   .hero__headline { font-size: 9vw; }
   .job--big { flex-direction: row; align-items: center; gap: 2rem; }
   .job--big .job__frame { flex: 0 0 52%; }
-  .praise__rest { grid-template-columns: 1fr 1fr; }
+  .praise__grid { grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 1060px) {
   .g27 .navbar { width: var(--wrap); margin: 0 auto; padding-inline: 0; }
@@ -245,9 +243,7 @@
   .job--big .job__stat { font-size: clamp(7rem, 12vw, 11rem); }
   .job--big .job__title { font-size: 1.7rem; }
   .job__stat { font-size: 4rem; }
-  .praise__rest { grid-template-columns: repeat(6, 1fr); }
-  .praise__rest > * { grid-column: span 2; }
-  .praise__rest > :nth-child(n + 4) { grid-column: span 3; }
+  .praise__grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   .burst::before { animation: none; }
