@@ -30,6 +30,8 @@
         <link rel="preload" href="/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/fonts/poppins-900.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="stylesheet" href="/css/style.css">
+        <meta name="color-scheme" content="only light">
+        <meta name="darkreader-lock">
         <link rel="stylesheet" href="/css/2027.css">
         
         <script type="application/ld+json">
@@ -379,9 +381,27 @@
             (function () {
                 var badge = document.getElementById("badge");
                 var input = badge.querySelector("input");
-                input.addEventListener("input", function () {
-                    badge.style.setProperty("--cut", input.value);
+                function draw() { badge.style.setProperty("--cut", input.value); }
+                // iPhones only drag a range input by its (hidden) thumb, so the whole badge takes the drag.
+                function follow(e) {
+                    var box = badge.getBoundingClientRect();
+                    input.value = (e.clientX - box.left) / box.width * 100;
+                    draw();
+                }
+                input.addEventListener("input", draw); // keyboard and screen readers
+                var start = null, dragging = false;
+                badge.addEventListener("pointerdown", function (e) {
+                    start = e;
+                    dragging = false;
+                    badge.setPointerCapture(e.pointerId);
                 });
+                badge.addEventListener("pointermove", function (e) {
+                    if (!badge.hasPointerCapture(e.pointerId)) return;
+                    // A mostly vertical swipe is the page scrolling, not the slider.
+                    dragging = dragging || Math.abs(e.clientX - start.clientX) > Math.abs(e.clientY - start.clientY);
+                    if (dragging) follow(e);
+                });
+                badge.addEventListener("click", function (e) { if (e.target !== input) follow(e); });
             })();
         </script>
     </body>
