@@ -206,7 +206,7 @@
 
 /* Sign-off */
 .signoff { text-align: center; padding: 5rem 1.25rem; }
-.signoff h2 { margin: 0; font-size: clamp(2.75rem, 10vw, 8rem); }
+.signoff h2 { margin: 0 auto; max-width: var(--wrap); font-size: clamp(2.75rem, 10vw, 8rem); }
 .signoff .hero__actions { justify-content: center; margin-top: 2rem; }
 .g27 footer { background: var(--ink); color: #fff; border-top: 3px solid var(--gold); padding: 2rem 0; }
 .g27 .footer__container { width: var(--wrap); justify-content: space-between; align-items: center; gap: 1rem 2rem; }
