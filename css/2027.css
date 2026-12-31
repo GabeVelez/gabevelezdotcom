@@ -225,6 +225,23 @@
   .praise__card:hover img { border-color: var(--ink); transform: scale(1.12); }
 }
 
+/* Same grain as the sunbursts, fading in on hovered cards */
+.job, .praise__card, .g27 .card--related { position: relative; isolation: isolate; }
+.job::before, .praise__card::before, .g27 .card--related::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: url(/img/grain.svg) 0 0 / 320px;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+@media (hover: hover) {
+  .job:hover::before, .praise__card:hover::before, .g27 .card--related:hover::before { opacity: 0.28; }
+}
+
 /* Sign-off */
 .signoff { text-align: center; padding: 5rem 1.25rem; }
 .signoff h2 { margin: 0 auto; max-width: var(--wrap); font-size: clamp(2.75rem, 10vw, 8rem); }
