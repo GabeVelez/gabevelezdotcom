@@ -16,9 +16,11 @@
   --cream: #f8ecd2;
   --wrap: min(1280px, 100% - 2.5rem);
   --stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16' viewBox='0 0 28 16'%3E%3Cpath fill='%23c1932e' d='M14 2l1.8 3.9 4.2.5-3.1 2.9.8 4.2L14 11.4l-3.7 2.1.8-4.2L8 6.4l4.2-.5z'/%3E%3C/svg%3E");
+  height: auto; /* so the cream covers the whole page, not just the first screen */
   background: var(--cream);
   overflow-x: clip;
 }
+html:has(.g27) { background: #100f0d; } /* what shows past the header and footer when a phone overscrolls */
 .home h1, .home h2, .home h3, .home p, .home blockquote { margin: 0; }
 
 /* Type */
@@ -255,6 +257,9 @@
 .g27 .footer__links li:last-child a { min-width: 1.5rem; text-align: center; }
 .g27 .footer__links a:hover { color: var(--gold-lite); border-color: var(--red); }
 
+@media (max-width: 699px) {
+  .g27 .footer__container { justify-content: center; text-align: center; }
+}
 @media (min-width: 700px) {
   .job { padding: 1.75rem; }
   .hero__grid { grid-template-columns: 1.5fr 1fr; }
