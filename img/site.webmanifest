@@ -1,7 +1,7 @@
 {
   "name": "Gabe Velez - Product Designer & Front End Developer",
   "short_name": "Gabe Velez",
-  "description": "Portfolio site of Gabe Velez, a multi-disciplined designer and developer with over 15 years of experience.",
+  "description": "Portfolio site of Gabe Velez, a multi-disciplined designer and developer with over 10 years of experience.",
   "icons": [
     {
       "src": "/img/android-chrome-192x192.png",
@@ -14,8 +14,8 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#1B2021",
-  "background_color": "#1B2021",
+  "theme_color": "#100f0d",
+  "background_color": "#100f0d",
   "display": "standalone",
   "start_url": "/",
   "scope": "/"
