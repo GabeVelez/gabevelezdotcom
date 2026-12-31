@@ -218,6 +218,13 @@
 .praise__by img { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--gold); }
 .praise__by strong { display: block; font-weight: 700; font-size: 0.9rem; color: var(--cream); }
 
+.praise__card, .praise__card * { transition: transform 0.25s cubic-bezier(0.3, 1.8, 0.5, 1), background-color 0.2s, border-color 0.2s, color 0.2s; }
+@media (hover: hover) {
+  .praise__card:hover { background-color: var(--gold-lite); border-color: var(--gold-lite); color: var(--ink); transform: translateY(-6px) rotate(-1deg); }
+  .praise__card:hover .praise__by, .praise__card:hover strong { color: var(--ink); }
+  .praise__card:hover img { border-color: var(--ink); transform: scale(1.12); }
+}
+
 /* Sign-off */
 .signoff { text-align: center; padding: 5rem 1.25rem; }
 .signoff h2 { margin: 0 auto; max-width: var(--wrap); font-size: clamp(2.75rem, 10vw, 8rem); }
@@ -261,6 +268,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .burst::before { animation: none; }
+  .praise__card:hover, .praise__card:hover img { transform: none; }
   .g27 *, .g27 *::before { transition: none !important; }
 }
 
