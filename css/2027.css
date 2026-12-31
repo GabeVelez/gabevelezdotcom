@@ -208,9 +208,16 @@
 
 /* Sign-off */
 .signoff { text-align: center; padding: 5rem 1.25rem; }
-.signoff h2 { font-size: clamp(2.75rem, 10vw, 8rem); }
+.signoff h2 { margin: 0; font-size: clamp(2.75rem, 10vw, 8rem); }
 .signoff .hero__actions { justify-content: center; margin-top: 2rem; }
-.g27 footer { background: var(--ink); border-top: 3px solid var(--gold); }
+.g27 footer { background: var(--ink); color: #fff; border-top: 3px solid var(--gold); padding: 2rem 0; }
+.g27 .footer__container { width: var(--wrap); justify-content: space-between; align-items: center; gap: 1rem 2rem; }
+.g27 .footer__credit { margin: 0; font-size: 0.875rem; }
+.g27 .footer__heart { color: #e81d24; }
+.g27 .footer__links { list-style: none; margin: 0; padding: 0; gap: 2rem; font-size: 0.95rem; }
+.g27 .footer__links a { display: block; padding: 0.7rem 0 0.35rem; border-bottom: 3px solid var(--gold); color: #fff; font-weight: 700; line-height: 1.2; text-transform: uppercase; transition: color 0.15s ease, border-color 0.15s ease; }
+.g27 .footer__links li:last-child a { min-width: 1.5rem; text-align: center; }
+.g27 .footer__links a:hover { color: var(--gold-lite); border-color: var(--red); }
 
 @media (min-width: 700px) {
   .job { padding: 1.75rem; }
@@ -365,8 +372,7 @@
 .g27 .block__text--small { font-size: 0.85rem; font-weight: 500; }
 .g27 .company__link, .g27 .company__link--small { background: var(--ink); color: var(--cream); }
 .g27 .company__link:hover, .g27 .company__link--small:hover { background: var(--red); color: #fff; }
-.g27 .block__red .company__link, .g27 .block__red .company__link--small, .g27 footer .company__link { background: #fff; color: var(--ink); }
-.g27 footer .company__link:hover { background: var(--gold-lite); color: var(--ink); }
+.g27 .block__red .company__link, .g27 .block__red .company__link--small { background: #fff; color: var(--ink); }
 .casestudy .block a:not([class]) { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .g27 .comparison-subtitle { color: inherit; font-weight: 900; font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 0.75rem; }
 .g27 .comparison-item { font-size: 1rem; line-height: 1.5; padding-block: 0.5rem; }
