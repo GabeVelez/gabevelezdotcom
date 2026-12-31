@@ -372,6 +372,7 @@
 .g27 .block__text--small { font-size: 0.85rem; font-weight: 500; }
 .g27 .company__link, .g27 .company__link--small { display: inline; padding: 0; background: none; color: inherit; font-weight: 700; line-height: inherit; text-transform: none; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .g27 .company__link:hover, .g27 .company__link--small:hover { background: none; color: inherit; text-decoration-thickness: 4px; }
+.g27 .intro .company__link, .g27 .intro .company__link--small { text-decoration-color: currentColor; }
 .casestudy .block a:not([class]) { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .g27 .comparison-subtitle { color: inherit; font-weight: 900; font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 0.75rem; }
 .g27 .comparison-item { font-size: 1rem; line-height: 1.5; padding-block: 0.5rem; }
