@@ -194,11 +194,11 @@
             <section class="block block__gray">
                 <div class="block__container">
                     <h3 class="block__title">Summary</h3>
-                    <p>TokTix is a solo build that went from an idea to a live, in-market product. It ships as native iOS and Android apps and runs an active pilot with a real event company. I designed and built every piece of it, with AI-assisted development speeding up the work. Real-time analytics, in-app refunds, multi-organization workspaces, and role-based access have all shipped to production, growing TokTix from a ticketing MVP into full event operations infrastructure. Chargeback dispute protection is the current build.</p>
+                    <p>TokTix is a solo build that went from an idea to a live, in-market product. It ships as native iOS and Android apps and runs an active pilot with a real event company. I designed and built every piece of it, with AI-assisted development speeding up the work. Real-time analytics, in-app refunds, multi-organization workspaces, role-based access, and chargeback and dispute handling have all shipped to production, growing TokTix from a ticketing MVP into full event operations infrastructure. A desktop version and an MCP connector are in development now.</p>
 
                     <ul>
                         <li><strong>Technical Scope:</strong> React Native mobile app, Next.js web platform, and a Firebase backend with real-time features, Stripe Connect payments, AI flyer extraction through Gemini and Genkit, Telnyx SMS marketing, Apple and Google Wallet passes, and an automated end-to-end test suite</li>
-                        <li><strong>Current Status:</strong> Beta launched August 2025; now live as native iOS and Android apps in an active pilot with a real event company. Analytics, refunds, organizations, and company/event-based roles are shipped; chargeback dispute protection is in development</li>
+                        <li><strong>Current Status:</strong> Beta launched August 2025; now live as native iOS and Android apps in an active pilot with a real event company. Analytics, refunds, organizations, company/event-based roles, and chargeback and dispute handling are shipped; a desktop version and an MCP connector are in development</li>
                         <li><strong>Architecture Design:</strong> Cross-platform service architecture with clean separation of concerns preventing typical solo project technical debt</li>
                         <li><strong>UX Philosophy:</strong> "Sleek and simple" design approach prioritizing core user flows over feature bloat, competing with established platforms like Posh, Luma, and Dice</li>
                         <li><strong>Solo Development:</strong> Everything from market research and technical architecture to mobile, web, and deployment infrastructure</li>
@@ -327,7 +327,7 @@
 
                     <p class="block__text--small">Event publishing workflow with draft system, validation, and error recovery.</p>
 
-                    <p><strong>Payment Processing Integration:</strong> Integrated Stripe Connect to enable direct payouts to event promoters while maintaining platform transaction visibility. Implemented secure webhook handling and error handling for payment failures. Automating the chargeback process is a work in progress, adding dispute tracking and fund recovery directly into the payment flow.</p>
+                    <p><strong>Payment Processing Integration:</strong> Integrated Stripe Connect to enable direct payouts to event promoters while maintaining platform transaction visibility. Implemented secure webhook handling and error handling for payment failures. Chargeback handling is automated too, with dispute tracking and fund recovery built directly into the payment flow.</p>
 
                     <h4 class="block__subtitle">AI-Assisted Development Journey</h4>
                     <p>The development journey became a fascinating exploration of AI-assisted coding tools and workflows, evolving as I learned what worked best for this project:</p>
@@ -387,7 +387,7 @@
                     <ul>
                         <li><strong>Analytics (shipped):</strong> Real-time event dashboards with sales timelines, ticket-tier breakdowns, and net payout tracking so promoters can see how an event is performing as it happens.</li>
                         <li><strong>Refunds (shipped):</strong> First-class refund handling built directly into the ticket and payment flow, with per-ticket refunds processed through Stripe so promoters can make buyers whole without leaving the platform.</li>
-                        <li><strong>Chargebacks (in development):</strong> Automated dispute handling through Stripe that tracks chargebacks in a dedicated ledger and recoups funds, protecting both the platform and the promoters running events on it.</li>
+                        <li><strong>Chargebacks &amp; Disputes (shipped):</strong> Automated dispute handling through Stripe that tracks chargebacks in a dedicated ledger and recoups funds, protecting both the platform and the promoters running events on it.</li>
                     </ul>
 
                     <h4 class="block__subtitle">Organizations &amp; Roles</h4>
@@ -415,12 +415,9 @@
                     <h3 class="block__title">Results</h3>
                     <p>The platform integrates complex technical requirements while keeping the simplified user experience that sets it apart from competitor platforms. Everything below is live in production today.</p>
 
-                    <video class="block__video" loading="lazy" controls poster="/img/heroimageb.webp">
-                        <source src="/img/herovideo-low.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
+                    <img class="block__image" src="/img/toktixHomepage.webp" srcset="/img/toktixHomepage.webp 1x, /img/toktixHomepage@2x.webp 2x" width="1440" height="830" loading="lazy" alt="TokTix homepage hero with the headline Sell tickets, text your guests, all from your phone, beside a phone showing a text blast that sold 37 tickets" />
 
-                    <p class="block__text--small">Toktix homepage hero AI video</p>
+                    <p class="block__text--small">The TokTix homepage today</p>
 
                     <h4 class="block__subtitle">Technical Achievements</h4>
                     <p>What's live in the stack today:</p>
@@ -443,7 +440,7 @@
                     <p class="block__text--small">Layout from the Pitch Deck - ask for access :)</p>
 
                     <h4 class="block__subtitle">Next Steps</h4>
-                    <p>With analytics, refunds, organizations, role-based access, AI flyer scanning, and SMS marketing shipped, current development focuses on chargeback dispute protection, automated promoter payouts, and AI flyer <em>generation</em> (the reverse of the shipped scanning flow) so the platform can expand beyond this first pilot to more event organizations while staying differentiated from competitors like Posh, Luma, and Dice.</p>
+                    <p>With analytics, refunds, organizations, role-based access, AI flyer scanning, SMS marketing, and chargeback and dispute handling shipped, current development focuses on a desktop version for organizers and an MCP connector that lets them work with TokTix from AI assistants like Claude and ChatGPT. Automated promoter payouts and AI flyer <em>generation</em> (the reverse of the shipped scanning flow) come next, so the platform can expand beyond this first pilot to more event organizations while staying differentiated from competitors like Posh, Luma, and Dice.</p>
 
                     <p style="margin-top:1.5rem;">
                         <a class="casestudy__cta" href="https://www.toktix.com/?utm_source=gabevelez.com&amp;utm_medium=portfolio&amp;utm_campaign=toktix-casestudy&amp;utm_content=results-cta" target="_blank" rel="noopener noreferrer">
