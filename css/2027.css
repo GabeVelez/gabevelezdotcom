@@ -123,8 +123,8 @@
 .hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
 
 /* Badge: artwork on the left of the handle, its real vector outlines on the right */
-.badge { --cut: 60; position: relative; width: min(100%, 11.5rem); margin: 0 auto; order: -1; aspect-ratio: 148 / 227; }
-.badge img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.badge { --cut: 60; position: relative; width: min(100%, 11.5rem); margin: 0 auto; order: -1; aspect-ratio: 148 / 227; cursor: ew-resize; touch-action: pan-y; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.badge img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
 .badge__art, .badge__brows { clip-path: inset(-5% calc(100% - var(--cut) * 1%) -5% 0); }
 .badge__brows, .badge__brows-plan { transition: transform 0.25s cubic-bezier(0.3, 1.8, 0.5, 1); }
 .badge:hover :is(.badge__brows, .badge__brows-plan), .badge:focus-within :is(.badge__brows, .badge__brows-plan) { transform: translateY(-1.6%); }
@@ -155,7 +155,7 @@
   font: 700 24px/38px system-ui, sans-serif;
   text-align: center;
 }
-.badge input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.badge input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
 .badge input:focus-visible ~ .badge__line::after { outline: 4px solid var(--red); outline-offset: 3px; }
 
 /* Cigar band divider */
