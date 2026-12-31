@@ -403,7 +403,10 @@
 .story { background: var(--cream); color: var(--ink); padding: 4rem 0; }
 .story__grid { width: var(--wrap); margin: 0 auto; display: grid; gap: 2.5rem; align-items: center; }
 .story p { margin: 0 0 1.4rem; font-size: 1.05rem; line-height: 1.7; }
-.story__badge { width: min(100%, 16rem); height: auto; margin: 0 auto; display: block; }
+.story__badge { position: relative; width: min(100%, 16rem); margin: 0 auto; }
+.story__badge img { display: block; width: 100%; height: auto; }
+.story__badge .story__brows { position: absolute; inset: 0; transition: transform 0.25s cubic-bezier(0.3, 1.8, 0.5, 1); }
+.story__badge:hover .story__brows { transform: translateY(-1.6%); }
 
 @media (min-width: 700px) {
   .g27 .casestudy__image { aspect-ratio: auto; }
