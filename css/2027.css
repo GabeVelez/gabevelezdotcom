@@ -193,15 +193,15 @@
 .job__go { margin-top: auto; font-weight: 700; text-transform: uppercase; font-size: 0.9rem; border-bottom: 3px solid var(--pop); }
 
 /* Kind words */
-.home .testimonials { padding: 5rem 0; background: var(--ink); color: var(--cream); }
+.home .testimonials { padding: 3.5rem 0; background: var(--ink); color: var(--cream); }
 .praise { width: var(--wrap); margin: 0 auto; }
 .praise .section__title { width: auto; }
 #work { scroll-margin-top: 40px; }
-.praise__lead { font-weight: 700; font-size: clamp(1.6rem, 4.2vw, 3.25rem); line-height: 1.18; letter-spacing: -0.02em; color: var(--gold-lite); text-wrap: pretty; }
-.praise__by { display: flex; align-items: center; gap: 1rem; margin: 1.75rem 0 3.5rem; font-size: 1rem; line-height: 1.35; }
+.praise__lead { font-weight: 700; font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.3; letter-spacing: -0.01em; color: var(--gold-lite); text-wrap: balance; }
+.praise__by { display: flex; align-items: center; gap: 1rem; margin: 1.25rem 0 2.25rem; font-size: 1rem; line-height: 1.35; }
 .praise__by img { width: 64px; height: 64px; border-radius: 50%; border: 3px solid var(--gold); }
 .praise__by strong { display: block; font-weight: 700; }
-.praise__rest { display: grid; gap: 2.5rem; border-top: 3px solid var(--gold); padding-top: 2.5rem; }
+.praise__rest { display: grid; gap: 2rem; border-top: 3px solid var(--gold); padding-top: 2.25rem; }
 .praise__rest blockquote { font-size: 1rem; line-height: 1.55; }
 .praise__rest .praise__by { margin: 1.1rem 0 0; font-size: 0.875rem; }
 .praise__rest .praise__by img { width: 44px; height: 44px; border-width: 2px; }
