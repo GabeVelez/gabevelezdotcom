@@ -79,6 +79,20 @@
   background: repeating-conic-gradient(var(--ray, #cda03a) 0 7.5deg, transparent 7.5deg 15deg);
   animation: burst 160s linear infinite;
 }
+/* Printed-ink grain: light at the centre of the rays, heavier toward the edges */
+.burst::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: url(/img/grain.svg) 0 0 / 320px;
+  opacity: 0.28;
+  -webkit-mask-image: radial-gradient(circle at var(--burst-x, 50%) 50%, rgb(0 0 0 / 0.35), #000 60%);
+  mask-image: radial-gradient(circle at var(--burst-x, 50%) 50%, rgb(0 0 0 / 0.35), #000 60%);
+}
+/* Case studies: fade out before the flat strip behind the main image */
+.opener.burst::after { -webkit-mask-image: linear-gradient(#000 65%, transparent); mask-image: linear-gradient(#000 65%, transparent); }
 @keyframes burst { to { transform: rotate(1turn); } }
 
 /* Hero */
